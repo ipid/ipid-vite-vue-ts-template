@@ -29,6 +29,13 @@
     "yarn": "【【本项目禁止使用 yarn，请使用 pnpm】】",
     "pnpm": "10.12.4"
   },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "@parcel/watcher",
+      "vue-demi"
+    ]
+  },
   "devDependencies": {
     "@tsconfig/node24": "24.0.1",
     "@types/node": "24.0.10",
